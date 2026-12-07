@@ -1,0 +1,217 @@
+[
+ {
+  "id": "LEX_FRIDMAN_AI_PODCAST_002_2019:AI_011",
+  "question": "What are the biggest engineering challenges involved in creating a practical brain-computer interface?",
+  "answer": "Musk identifies several demanding engineering challenges, including materials science, electrical engineering, software, mechanical engineering, and microfabrication. The electrodes must be extremely small to minimize damage while remaining reliable for decades. Neural signals must be processed locally using very little electrical power because excessive heat could harm brain tissue. The system must also support both recording and stimulation, allowing communication in both directions. Finally, the implantation procedure must be automated so that the technology can eventually reach large numbers of people."
+ },
+ {
+  "id": "LEX_FRIDMAN_AI_PODCAST_002_2019:AI_012",
+  "question": "How could autonomous Tesla vehicles change the way ordinary people understand artificial intelligence and robotics?",
+  "answer": "Musk describes an autonomous vehicle as essentially a robot with four wheels. He believes that seeing large numbers of vehicles operate without human drivers could help the public understand what practical robotics looks like. He also points out that people can observe the development of a vehicle's driving behavior as Autopilot improves. He describes autonomous vehicles as capable of moving with greater precision in certain situations, such as maintaining a consistent position within a highway lane."
+ },
+ {
+  "id": "LEX_FRIDMAN_AI_PODCAST_002_2019:AI_013",
+  "question": "What are the biggest remaining technical challenges preventing Tesla from achieving full autonomous driving?",
+  "answer": "Musk explains that Tesla is approaching autonomous driving from two directions: improving higher-speed highway autonomy and developing lower-speed driving capabilities in more complex environments. He identifies complicated traffic lights and winding roads as important remaining challenges. He also argues that the hardest technical problem is creating an accurate three-dimensional representation of surrounding physical objects from camera and other sensor inputs. Once the system understands the environment accurately in this representation, planning and vehicle control become comparatively easier."
+ },
+ {
+  "id": "LEX_FRIDMAN_AI_PODCAST_002_2019:AI_014",
+  "question": "How does Tesla monitor driver attention, and can entertainment features contribute to a safer driving experience?",
+  "answer": "Musk confirms that Tesla uses steering-wheel torque as a method of monitoring driver engagement during Autopilot operation. He also agrees with the idea that entertainment features such as in-car karaoke can make driving more enjoyable. When asked whether enjoyment and safety can coexist, he agrees that achieving both would be desirable."
+ },
+ {
+  "id": "LEX_FRIDMAN_AI_PODCAST_002_2019:AI_015",
+  "question": "What does the image of Earth as a tiny pale blue dot tell us about humanity and the importance of becoming a multi-planetary civilization?",
+  "answer": "Musk reflects on Carl Sagan's famous perspective of Earth as a tiny planet in an enormous universe. He argues that humanity should avoid becoming too focused on internal conflicts while ignoring the vulnerability of civilization as a whole. He points out that civilizations can rise and fall, and that humanity should not assume its continued survival is guaranteed. He also discusses the possibility of Earth eventually becoming uninhabitable as the Sun evolves. He believes expanding beyond Earth, particularly through establishing a human presence on Mars, is an important way to improve humanity's long-term chances of survival."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_001",
+  "question": "What is the main purpose of Neuralink, and what is the company trying to achieve?",
+  "answer": "Musk explains that the immediate purpose of the presentation is recruiting talented people who can help turn Neuralink's technology into a reliable, affordable, and widely accessible product. The broader mission is to develop a brain-computer interface that can connect directly with the human nervous system. He emphasizes that the company needs engineers and specialists from different technical backgrounds to solve the difficult problems involved in making the technology practical."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_002",
+  "question": "How has Neuralink simplified the physical design of its brain-computer interface?",
+  "answer": "Musk explains that earlier versions involved multiple components, including hardware positioned behind the user's ear. Neuralink redesigned the system into a much smaller device approximately the size of a large coin. It is implanted into the skull, replacing a small section of bone, while extremely thin electrode threads connect it to the brain. He compares the simplified design to a Fitbit implanted inside the skull, emphasizing that the intention is for users to look completely normal after the procedure."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_003",
+  "question": "How much information can the Neuralink prototype collect from the brain?",
+  "answer": "Musk presents the prototype as having approximately 1,024 channels, allowing it to record neural activity from many locations. He describes this as a major improvement over existing consumer-oriented neural interface devices. The small size of the implant is also important because it needs to fit inside the skull without creating a large external device."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_004",
+  "question": "What role will robotics play in the surgical implantation of Neuralink?",
+  "answer": "Musk explains that Neuralink is developing a specialized surgical robot intended to automate almost the entire implantation procedure. The long-term objective is for the robot to perform the incision, remove the required section of skull, insert the electrode threads, place the implant, and close the surgical opening. He emphasizes that the robot is already functional and has been used in the company's implantation procedures. Automation is intended to improve precision, consistency, speed, and safety."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_005",
+  "question": "How can Neuralink insert extremely small electrodes into the brain while minimizing damage?",
+  "answer": "Musk explains that the surgical robot uses imaging to identify the location of blood vessels and avoid them during electrode insertion. By making the electrode threads extremely thin and controlling their placement precisely, Neuralink aims to minimize bleeding and observable damage to surrounding neural tissue. He presents precision robotics as a critical part of making brain implantation safer and more practical."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_006",
+  "question": "How does Neuralink detect and interpret signals produced by neurons?",
+  "answer": "Musk demonstrates the implant operating in a pig and explains that its electrodes detect electrical spikes produced by neurons. When the animal touches objects with its snout, the neural activity changes and the system detects those signals. The presentation uses visual displays and audio signals to demonstrate the relationship between physical activity and recorded neural activity. He uses the demonstration to show that the implant can collect information from the nervous system in real time."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_007",
+  "question": "Can Neuralink operate with more than one implant in the same animal?",
+  "answer": "Musk explains that the company has experimented with placing two Neuralink implants in individual pigs. He presents this as an additional demonstration of the flexibility of the technology and the possibility of using multiple implants to interact with different areas of the nervous system."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_008",
+  "question": "Can Neuralink do more than read brain activity and actually stimulate neurons?",
+  "answer": "Musk explains that Neuralink is designed not only to record neural signals but also to stimulate neurons through carefully controlled electrical fields. This requires precise control over the timing, intensity, and spatial distribution of electrical stimulation. Different brain regions may require different stimulation levels, and the company must ensure that stimulation does not cause long-term damage. He describes this ability to both read and write neural information as an important step toward more advanced brain-computer interaction."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_009",
+  "question": "Could developers eventually build applications and video games that interact directly with Neuralink?",
+  "answer": "Musk agrees that gaming is a likely future application of Neuralink. He discusses the possibility of developers interacting with neural data through software interfaces and APIs. He also supports the idea of using video games as a practical benchmark for the technology. For example, allowing a person with severe paralysis to control a complex game such as StarCraft could demonstrate meaningful progress in brain-computer communication."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_010",
+  "question": "What kinds of medical conditions could Neuralink potentially help treat?",
+  "answer": "Musk believes that interfacing with the brain's cortex could potentially help address conditions such as blindness, paralysis, and hearing impairment. He also discusses the possibility of interacting with deeper brain structures in the future. He identifies conditions including depression, addiction, and anxiety as areas where more advanced brain interfaces might eventually provide useful medical applications. These are long-term possibilities rather than established treatments."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_011",
+  "question": "Will people be able to remove and upgrade their Neuralink implants as the technology improves?",
+  "answer": "Musk explains that Neuralink wants the implant to be removable without causing observable behavioral changes. He argues that upgradeability will be important because early versions of the technology will eventually become outdated. Similar to upgrading a smartphone, users should ideally be able to replace an older Neuralink device with a more advanced version as the company develops better hardware and capabilities."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_012",
+  "question": "Could Neuralink eventually restore movement in people who have suffered severe spinal cord injuries?",
+  "answer": "Musk describes a potential system in which one implant records the movement intentions generated by the brain, while another implant is positioned below the location of a spinal cord injury. The two devices could create a neural bridge that transmits signals around the damaged section of the spinal cord. He believes that, in the long term, this approach could potentially restore substantial movement, including the ability to walk and use the hands, even in people with severe spinal injuries."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_013",
+  "question": "Could Neuralink eventually allow people to save, replay, or transfer their memories?",
+  "answer": "Musk believes that future brain-computer interfaces could potentially allow memories to be recorded and replayed. He discusses the idea of creating a digital backup of memories that could be stored and later restored. He also raises the possibility that memories might eventually be transferred into another body or a robotic system. He acknowledges that such possibilities sound futuristic but sees them as potential long-term consequences of increasingly advanced neural interfaces."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_014",
+  "question": "Could Neuralink help scientists understand the nature of human consciousness?",
+  "answer": "Musk believes that Neuralink could provide valuable insight into consciousness by allowing scientists to observe neural activity in much greater detail. He reflects on the evolution of the universe, from simple fundamental particles to increasingly complex structures and eventually conscious biological systems. He finds it remarkable that matter evolved into organisms capable of thinking, communicating, and questioning their own existence."
+ },
+ {
+  "id": "NEURALINK_PROGRESS_UPDATE_2020:NEURALINK_015",
+  "question": "Why does Musk believe brain-computer interfaces will become important as artificial intelligence advances?",
+  "answer": "Musk explains that beyond treating neurological disorders and improving human capabilities, Neuralink has a broader strategic purpose. He believes humanity will eventually need to determine how to coexist with increasingly advanced artificial intelligence. A direct interface between the human brain and digital systems could potentially help humans remain closely connected to the capabilities of advanced AI rather than becoming increasingly separated from it."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_001",
+  "question": "How has SpaceX managed to develop Starbase and make such rapid progress in building Starship prototypes and infrastructure within a relatively short period?",
+  "answer": "Musk attributes the progress to an extremely talented and hardworking team, combined with lessons he has learned about accelerating engineering development. One important principle is that if a design takes too long to develop, it may be fundamentally too complicated and should be reconsidered. SpaceX tries to remove unnecessary components and processes rather than accepting complexity as unavoidable. The company also changed from advanced carbon-fiber construction to stainless steel because the original approach was taking too long."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_002",
+  "question": "What organizational practices help SpaceX avoid engineering problems and make decisions quickly while developing a complex vehicle like Starship?",
+  "answer": "Musk explains that engineers should understand how the entire vehicle works rather than concentrating exclusively on their own individual systems. When departments operate independently, they can optimize their own components while creating problems for the overall vehicle. He believes engineers should challenge assumptions and question requirements received from other teams. Even requirements created by highly intelligent or experienced people can be incorrect. The goal is to optimize the complete system rather than individual departments."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_003",
+  "question": "What systematic process does Musk recommend engineers follow when designing and improving complex systems?",
+  "answer": "Musk describes a five-step approach. First, make the requirements less unreasonable by questioning whether they are necessary or correct. Second, try to delete parts, processes, or steps that are not essential. Third, simplify and optimize what remains. Fourth, accelerate the development cycle. Fifth, automate the process. He emphasizes that deleting unnecessary elements is particularly important because engineers naturally tend to add components to cover hypothetical situations. If engineers are not occasionally adding something back after removing too much, they probably have not been aggressive enough in simplifying the design."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_004",
+  "question": "How are Starship's grid fins designed to control the vehicle during its return, and what engineering considerations determine their placement?",
+  "answer": "Musk explains that the grid fins provide aerodynamic control during the booster's return. Their positioning must account for the forces required to rotate and control the vehicle around its center of mass. The distance between the control surfaces and the center of mass affects how much force is needed to change the vehicle's orientation. He compares this relationship to a seesaw or a long wrench: increasing the distance from the pivot point can make it easier to produce a turning effect. The design therefore involves balancing aerodynamic forces, vehicle geometry, and control authority."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_005",
+  "question": "What improvements are being pursued in the Raptor engine, and why is simplifying the engine design important?",
+  "answer": "Musk discusses the evolution from the original Raptor engine toward Raptor 2. The newer version is intended to be significantly simpler, with fewer complicated pipes, connections, and components. Reducing complexity can improve manufacturing, reliability, and production speed. Musk's broader engineering philosophy is that an engine should not contain unnecessary features simply because they were part of an earlier design. Each new version should incorporate lessons from previous hardware and remove elements that do not contribute enough value."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_006",
+  "question": "How does Starship fit into NASA's plans for returning astronauts to the Moon, and what role does the lunar landing version play?",
+  "answer": "Musk discusses the Human Landing System concept, in which a specialized Starship configuration is intended to transport astronauts between lunar orbit and the Moon's surface. The lunar version has different requirements from the standard Earth-returning Starship. Its design must account for the Moon's environment and the operational needs of a lunar mission. He also discusses the importance of developing the vehicle and its supporting systems as part of a broader transportation architecture rather than treating the spacecraft as an isolated product."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_007",
+  "question": "What technical considerations are involved in separating Starship from its Super Heavy booster, and why are hot-gas thrusters being considered?",
+  "answer": "Musk discusses the mechanisms required to separate the upper stage from the booster safely and efficiently. The separation system must work reliably while the vehicle is moving at high speed and operating under demanding conditions. Hot-gas thrusters are part of the approach to managing vehicle movement and orientation during the separation process. The overall objective is to create a reliable sequence that supports Starship's mission while minimizing unnecessary hardware and complexity."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_008",
+  "question": "What are the main differences between the earlier Raptor engines and the next generation, and how does simplification improve the design?",
+  "answer": "Musk explains that Raptor 2 represents a substantial improvement over the first version. The newer engine has a cleaner and more compact arrangement, with many of the pipes and wiring arrangements found on the earlier engine removed or simplified. The purpose is not merely to make the engine look better. Simplification can reduce manufacturing difficulty, improve reliability, and make the engine easier to produce at scale. SpaceX expects future engine generations to continue improving through repeated testing and iteration."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_009",
+  "question": "Why does SpaceX accept experimental failures during Starship development, and how is this different from the approach used for other spacecraft?",
+  "answer": "Musk explains that different spacecraft programs require different levels of conservatism. A crewed vehicle such as Dragon must be designed and tested with extremely high safety margins because a failure could cost human lives. Starship's early development program has a different objective: learn as quickly as possible through repeated tests and design improvements. Since early prototypes are not carrying astronauts, SpaceX can accept certain experimental failures in exchange for valuable engineering information. The goal is to identify weaknesses, improve the design, and eventually achieve a fully reusable orbital rocket."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_010",
+  "question": "Will Starship need a launch escape system to protect astronauts, or does Musk expect the spacecraft itself to become sufficiently safe?",
+  "answer": "Musk explains that an escape system cannot solve every possible emergency during a mission. On the Moon or Mars, traditional parachute-based escape concepts are not practical in the same way they are on Earth. A spacecraft traveling to these destinations must ultimately be safe enough to protect its occupants without relying on an escape vehicle. His expectation is that extensive flight experience and repeated testing will help SpaceX understand failure modes and improve Starship's reliability before carrying people."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_011",
+  "question": "What are the biggest technical challenges involved in developing Starship's thermal protection system for atmospheric reentry?",
+  "answer": "Musk identifies the heat shield as one of the major challenges. Starship must survive extremely high temperatures when returning from orbital velocity. Its ceramic tiles need to remain attached and avoid cracking or damaging neighboring tiles. Even relatively small defects could create serious problems because hot plasma can reach the vehicle's structure during reentry. SpaceX therefore needs to test the thermal protection system, understand how it behaves under real flight conditions, and improve the tile design and attachment methods as problems are discovered."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_012",
+  "question": "What does SpaceX need to learn from Starship's first orbital flight attempts, particularly regarding reentry and the vehicle's overall performance?",
+  "answer": "Musk explains that reaching space is significantly easier than reaching orbit and returning safely. Orbital reentry creates much more severe heating conditions than a short suborbital flight. One of the central questions is whether the thermal protection system can survive the energy involved in returning from orbit. SpaceX expects early flights to provide important information about the vehicle's actual behavior, including temperature measurements and other engineering data. The company will use the results to identify weaknesses and improve future versions."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_013",
+  "question": "How is SpaceX improving Starship's manufacturing process, and why is it important to simplify the construction of large rocket structures?",
+  "answer": "Musk describes how SpaceX continues to modify its production facilities and manufacturing methods as the vehicle evolves. Different areas of the factory are assigned to different construction activities, but the organization of the production process is not fixed permanently. The company changes its workflow when a better approach becomes available. He also discusses improvements to the nose-cone manufacturing process, including the use of stretched steel sections to create smoother structures. The overall objective is to make large rocket components easier and faster to manufacture."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_014",
+  "question": "How does Starship's size and geometry affect its ability to control its orientation during flight and descent?",
+  "answer": "Musk explains that vehicle control depends on the relationship between the center of mass and the center of pressure, as well as the position of the aerodynamic control surfaces. The grid fins must generate enough force to rotate the vehicle in the required direction. A control surface positioned farther from the center of mass can produce a larger turning effect with less force. SpaceX continues to evaluate the arrangement and geometry of the fins to improve the vehicle's ability to maneuver during its return."
+ },
+ {
+  "id": "INTERVIEW_10:STARBASE_015",
+  "question": "Why does Musk believe SpaceX must work with extreme urgency to develop Starship and establish a human presence beyond Earth?",
+  "answer": "Musk argues that humanity's ability to become a multiplanetary civilization depends on making substantial progress in spaceflight technology. He points to the historical decline in the pace of human space exploration after the Apollo era as a warning that progress is not guaranteed. SpaceX's objective is to reverse that trend by increasing the rate of innovation and making space transportation more capable and affordable. He believes that rapid development and fully reusable rockets could make it possible to establish a city on Mars. Beyond the engineering achievement, he sees space exploration as a source of inspiration and a way to give humanity a more exciting long-term future."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_001",
+  "question": "Why does Elon Musk consider Tesla to be much more than an electric vehicle company?",
+  "answer": "Musk explains that Tesla has extensive artificial intelligence activities involving hardware, inference, and model training. He believes Tesla is a leader in applying real-world AI to practical problems, particularly autonomous driving. He also emphasizes that AI has applications beyond self-driving vehicles and that the company intends to explore additional areas where intelligent systems can interact with the physical world."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_002",
+  "question": "Why does Tesla primarily rely on vision neural networks for autonomous driving, and what other sensory capabilities might be necessary?",
+  "answer": "Musk explains that driving is fundamentally a visual activity and compares Tesla's autonomous driving system to the biological visual neural network used by humans. Tesla uses cameras and artificial neural networks to interpret the surrounding environment. However, he acknowledges that audio can also be important. Autonomous vehicles may need to recognize emergency vehicles through their sounds and understand verbal instructions or warnings from people inside the vehicle. He considers these additional sensory capabilities useful for achieving complete autonomy."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_003",
+  "question": "How does Tesla train its autonomous driving AI to work across different countries with different road systems and driving conditions?",
+  "answer": "Musk explains that Tesla uses driving data from approximately 50 different countries. However, solving autonomous driving is already an extremely difficult problem, so Tesla initially concentrates on one country, the United States, before expanding its capabilities internationally. He explains that different countries have differences in road infrastructure and driving conditions, which introduce additional complexity. Nevertheless, Tesla continues using international video data, and Musk emphasizes that the fundamental priority of autonomous driving should always be avoiding collisions."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_004",
+  "question": "What should be the most important rule guiding an autonomous vehicle's artificial intelligence when encountering an unfamiliar object?",
+  "answer": "Musk emphasizes that the primary instruction for an autonomous vehicle should be not to crash. He argues that a vehicle should not need to identify every possible object before deciding to avoid it. Even if the system encounters something completely unfamiliar, such as an unexpected object on the highway, it should still recognize the need to avoid hitting it. This reflects his preference for safety-oriented behavior rather than depending entirely on recognizing every possible object."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_005",
+  "question": "How much of Tesla's manufacturing process is already automated, and why does Musk believe humanoid robots could become useful in production?",
+  "answer": "Musk explains that Tesla's manufacturing system contains different levels of automation. Some production stages are almost entirely automated, while others still require substantial manual work. He estimates that most of the manufacturing process is already automated. He also discusses manufacturing innovations such as large aluminum high-pressure die-cast components, which allow substantial sections of a vehicle to be produced as single pieces. He explains that the development of a humanoid robot is not simply a response to Tesla's manufacturing requirements, but rather an effort to create a useful general-purpose robot that can eventually perform a wide range of tasks safely."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_006",
+  "question": "Why is Tesla developing the Dojo supercomputer specifically for artificial neural network training instead of relying entirely on traditional CPUs and GPUs?",
+  "answer": "Musk explains that CPUs and GPUs were originally designed as general-purpose computing processors rather than being specifically optimized for neural network training. Although GPUs have become effective at training AI models, he believes that a specialized architecture could provide better performance. Dojo is designed specifically for neural network training, using an application-specific approach. Musk argues that systems built for a particular purpose can outperform general-purpose systems when performing that specialized task."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_007",
+  "question": "How can neural networks and computer vision work together to create a safer autonomous driving system?",
+  "answer": "Musk explains that a system capable of processing surrounding video through neural networks and converting that information into a structured vector representation can create an understanding of the driving environment. He compares this representation to a video game in which vehicles and pedestrians can be modeled and their movements predicted. He believes that traditional control and planning algorithms can already achieve autonomous driving with safety exceeding human performance when combined with neural-network-based perception. However, he also considers neural networks potentially beneficial for improving the planning and control process."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_008",
+  "question": "Does Elon Musk believe machine learning should be used throughout every engineering and manufacturing process?",
+  "answer": "Musk expresses a cautious attitude toward using machine learning for problems that can be solved through simpler engineering methods. He argues that machine learning is difficult to implement and should not automatically become the preferred solution to every technical challenge. He believes engineers should use it when the problem genuinely requires it rather than applying it unnecessarily. He also suggests that humanoid robots capable of understanding natural instructions may create more opportunities for practical machine learning applications in manufacturing."
+ }
+]

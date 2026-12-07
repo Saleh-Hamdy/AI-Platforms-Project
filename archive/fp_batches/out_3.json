@@ -1,0 +1,174 @@
+[
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_009",
+  "answer": "Real-world accidents and dangerous situations become less frequent as autonomous vehicles improve. That creates a challenge, because AI systems need enough examples of rare situations to learn how to respond safely. Simulation lets us recreate unusual scenarios, including situations immediately before a potential collision. By generating these situations artificially, our engineers can test different actions and determine which responses are most likely to minimize injuries to passengers and pedestrians."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_010",
+  "answer": "The initial purpose of Optimus is to perform tasks that are boring, repetitive, and dangerous for humans. I believe these activities are suitable starting points because they are jobs that people generally prefer to avoid. Rather than immediately attempting extremely complicated tasks, the robot should first demonstrate practical usefulness by performing basic physical work reliably. As its capabilities improve, it could eventually take on a much wider variety of activities."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_011",
+  "answer": "The majority of our training dataset consists of real video footage collected from vehicles operating on actual roads. I believe reality contains an enormous variety of unusual situations and unexpected events that are difficult to anticipate in advance. However, when we identify a rare or unusual situation, we can create numerous simulated variations of that event. This lets the AI learn from scenarios that might otherwise be too uncommon to provide sufficient training examples. The overall objective is to continually reduce the probability of collisions and injuries."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_012",
+  "answer": "The initial goal for Optimus is practical rather than speculative. I want the robot to perform boring, repetitive, and dangerous jobs that people do not want to do. Once it becomes capable of performing these tasks, additional applications could emerge. I also acknowledge that people might develop creative uses for humanoid robots, including companionship and personal assistance. However, the immediate priority is creating a useful robot that can operate safely."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_013",
+  "answer": "Automatic labeling is an extremely important component of our autonomous driving development. Large neural networks can process enormous quantities of driving data and help generate labels for training smaller models that eventually operate inside vehicles. Without this process, preparing sufficient labeled training data would become a major obstacle. I believe automatic labeling is a critical part of making autonomous driving technically achievable at scale."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_014",
+  "answer": "Our autonomous driving system is becoming increasingly capable of predicting what exists beyond its immediate visual field. For example, the system can estimate how a road continues around a corner or recognize the likely presence of pedestrians and cyclists even when only a small part of them is visible. I believe this predictive capability could eventually become significantly better than human perception. This ability is important because safe driving requires anticipating what may happen rather than simply reacting to visible objects."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_015",
+  "answer": "The initial version of Optimus is intended to be a general-purpose humanoid robot capable of performing activities normally carried out by people. Having a human-like physical structure allows it to interact with existing environments and use tools designed for human hands. I acknowledge that alternative hand configurations could be considered, but we initially intend to develop a five-fingered design. The robot does not necessarily need exceptional grip strength, but it must have enough dexterity to perform practical tasks such as carrying objects and using tools."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_016",
+  "answer": "I think this dilemma may occur less frequently than people imagine, because computers can process information and react much faster than humans. I compare human reaction capabilities with the processing speed required for advanced computer graphics and other computational tasks. I believe computers can evaluate situations at speeds that humans cannot achieve. Although I acknowledge that difficult scenarios cannot be completely ruled out, I consider the passenger-versus-pedestrian dilemma relatively rare in practical autonomous driving."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_017",
+  "answer": "I am confident that our existing Hardware 3 computer will eventually be capable of achieving full self-driving at a safety level significantly greater than that of human drivers. I estimate that future hardware generations could provide substantially more computing capability. However, improving the system is not simply about making it functional. The broader objective is to increase safety by progressively reducing the probability of accidents compared with human driving."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_018",
+  "answer": "I acknowledge that artificial intelligence systems relying on visual recognition could potentially be fooled by deliberately misleading visual information. An example is a person wearing a shirt with a stop-sign image, which could cause the vehicle to incorrectly recognize the image as a real traffic sign. When we identify these types of adversarial examples, we can train the neural networks to distinguish genuine traffic signs from misleading visual representations. This demonstrates the importance of continuously improving AI perception against unusual and intentionally deceptive situations."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_019",
+  "answer": "We can evaluate new autonomous driving models in shadow mode before deploying them across the vehicle fleet. In this approach, the neural network observes driving situations and predicts what it would have done, while the human driver continues controlling the vehicle. Differences between the AI's predicted actions and the driver's actual actions provide valuable information for evaluating the system. I also support the idea that an autonomous vehicle should adjust its speed according to its confidence. If the system understands less about its surroundings, it should drive more slowly and cautiously."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_020",
+  "answer": "I suggest that future autonomous driving systems could allow users to select different driving preferences. For example, one person might prefer conservative driving, while another might prefer a faster driving style. I compare this customization to the instructions people normally give to a human driver or ride-sharing service. Users could communicate that they are in a hurry or that they prefer a more relaxed journey, allowing the AI to adjust its driving behavior accordingly."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_021",
+  "answer": "People should already be concerned about artificial intelligence, even when current applications appear relatively narrow. I distinguish between limited systems designed to perform specific tasks, such as autonomous driving, and the possibility of future superhuman intelligence. I acknowledge that the development of intelligence exceeding human capabilities introduces significant uncertainty. For Tesla, the immediate objective is to create useful AI that people appreciate and that produces clearly positive outcomes."
+ },
+ {
+  "id": "TESLA_AI_DAY_2021:TESLA_AI_022",
+  "answer": "We expect autonomous driving technology to continue improving through advances in cameras, computing hardware, and artificial intelligence. I believe existing camera systems still have significant potential and that future hardware generations will provide additional improvements. I compare the future of autonomous vehicles with the historical transition from manually operated elevators to automated elevators. Just as people now expect elevators to operate automatically, I believe future generations will consider self-driving electric vehicles a normal part of everyday life. Manual and gasoline-powered vehicles may still exist, but they could become relatively uncommon."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_001",
+  "answer": "Despite humanity's problems and the fact that people sometimes behave badly, I genuinely care about humanity. I believe society should work toward creating a positive and exciting future that maximizes people's happiness. My motivation comes from wanting humanity to continue progressing rather than accepting a limited or stagnant future."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_002",
+  "answer": "My approach starts with the laws of physics, separating fundamental constraints from assumptions or conventional recommendations. I believe that physics cannot be ignored, while established methods can be questioned. First-principles thinking means breaking a problem down into its fundamental truths and reasoning from there instead of automatically following existing practices."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_003",
+  "answer": "Excellent manufacturing at high production volumes can push the cost of a product closer to the value of its raw materials, plus necessary intellectual property costs. Instead of designing around familiar tools and manufacturing methods, engineers should first imagine the ideal product and determine the best possible arrangement of its components. They can then work backward to discover how to manufacture it efficiently."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_004",
+  "answer": "Our Autopilot development required much more than simply creating a system that could keep a car in its lane. We initially worked with Mobileye technology before deciding to develop more of our own hardware and software. The system depends on extensive engineering, computing resources, data selection, neural-network architectures, and real-world testing. I also credit our talented engineering team, including Andrej Karpathy and Ashok Elluswamy, for their contributions."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_005",
+  "answer": "Autonomous driving turned out to be considerably harder than I initially expected. To solve it, machines must reproduce the essential capabilities humans use when driving. Humans rely on their eyes and biological neural networks to interpret visual information and make decisions. We therefore need cameras and advanced artificial neural networks capable of performing similar functions digitally."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_006",
+  "answer": "Perception, planning, and control are all important. An autonomous system must recognize and understand objects and situations, including complicated details such as partially open car doors. It must also interpret how different elements interact and respond to unusual situations on the road. The challenge is not simply recognizing objects but understanding the environment well enough to make appropriate driving decisions."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_007",
+  "answer": "One major challenge is transforming enormous amounts of visual information captured by cameras into an accurate representation of the surrounding world. The system receives a continuous stream of image data and must interpret it as meaningful objects and spatial information, including vehicles, pedestrians, road markings, curves, and traffic lights. Once this representation is accurate, the system can make decisions about how to control the vehicle."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_008",
+  "answer": "Once the system has built an accurate representation of the environment, I compare the control problem to a video game. The vehicle must choose suitable actions based on the information it has interpreted. However, the quality of those decisions depends heavily on the accuracy of the perception system and its ability to handle complex real-world situations."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_009",
+  "answer": "Autonomous driving is not a simple programming task. It requires enormous amounts of software capable of interpreting visual information, understanding the environment, and producing reliable decisions. The challenge involves building systems that work consistently across a huge variety of real-world situations rather than succeeding only in controlled demonstrations."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_010",
+  "answer": "Neural networks and real-world data are central parts of our approach. We must collect, organize, and use large quantities of driving information to improve our models. The system's performance depends not only on the neural-network architecture but also on the quality of the data and the process used to train, test, and validate the models."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_011",
+  "answer": "Training our AI systems takes an extensive computational effort. Processing large quantities of video and driving data requires specialized software and substantial computing resources. The goal is to improve the system's ability to recognize situations and make reliable decisions across increasingly complex environments."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_012",
+  "answer": "We have developed a large-scale data-engineering process involving custom software for training, labeling, and automatic labeling. Manually labeling every detail in surrounding-camera footage would take an enormous amount of human effort. Automatic labeling uses computing resources to identify and pre-label objects and events, allowing human reviewers to focus on correcting mistakes. This can dramatically increase the productivity of the labeling process."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_013",
+  "answer": "The possibilities for humanoid robots are extensive. Although we initially focus on practical applications, I believe a useful humanoid robot could interact with the world and assist people in many different ways. I see potential for robots to perform tasks that humans would rather avoid, particularly dangerous, repetitive, physically demanding, or boring work."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_014",
+  "answer": "I suggest that as technology advances, work could eventually become optional for many people. Robots could take over jobs that are dangerous, repetitive, unpleasant, or physically demanding. I also raise the possibility that society may need a universal basic income to address the economic consequences of widespread automation."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_015",
+  "answer": "I acknowledge that I have not fully explored the long-term possibility of producing more robots than vehicles. I describe Optimus as a general-purpose, helpful humanoid robot rather than a fictional giant transforming machine. I believe our experience developing real-world AI for autonomous driving could provide a foundation for creating robots that interact with and perform useful tasks in the physical world."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_016",
+  "answer": "I believe we have developed highly advanced AI for interacting with the real world through our autonomous-driving program. We have worked on systems that interpret visual information, understand physical environments, and translate that understanding into actions. I see these capabilities as relevant to robotics because both autonomous vehicles and humanoid robots must perceive and interact with the physical world."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_017",
+  "answer": "I identify dangerous, boring, repetitive, and physically harmful tasks as the most valuable early applications for humanoid robots. Rather than focusing only on replacing human workers, I see their usefulness in taking over activities that people do not particularly want to perform. This could improve productivity while reducing human exposure to unpleasant or hazardous work."
+ },
+ {
+  "id": "LEX_FRIDMAN_003_2021:AI_018",
+  "answer": "I suggest that advanced automation could fundamentally change how people live and work. If machines become capable of performing a large share of necessary tasks, human employment may no longer be essential for economic production. I believe society will need to consider how resources and income are distributed in such a future, including the possibility of universal basic income."
+ },
+ {
+  "id": "TED_2022_04_06:TED_001",
+  "answer": "People should be able to wake up and look forward to what comes next. I think public discussion often concentrates on one problem after another, which encourages pessimism. For me, progress should be guided by a positive vision of the future, not only by the need to solve an endless sequence of difficult problems."
+ },
+ {
+  "id": "TED_2022_04_06:TED_002",
+  "answer": "I believe the transition can succeed if society avoids complacency and keeps a strong sense of urgency. I identify three central requirements: clean electricity generation, mainly from solar and wind (with hydro, geothermal and nuclear also contributing); stationary batteries to store energy when the sun is not shining or the wind is not blowing; and electric transportation, including cars, planes and boats. I also note that rocket propellant could be produced using sustainable energy. In my view, the world can ultimately operate on a sustainable energy system if these parts are developed together."
+ },
+ {
+  "id": "TED_2022_04_06:TED_003",
+  "answer": "I identify battery-cell production as a major limiting factor. The constraint is not just assembling battery packs: the entire lithium-ion supply chain matters, including mining, the many refining stages, producing cells and assembling them into packs. The slowest part of that chain can determine how quickly the wider energy transition progresses."
+ },
+ {
+  "id": "TED_2022_04_06:TED_004",
+  "answer": "I give a rough estimate of approximately 300 terawatt-hours of installed battery capacity. The calculation is not limited to replacing today's electricity generation: electrifying heating and transportation would also increase electricity demand, which I estimate could roughly triple the amount of electricity needed. I stress that the number is approximate and encourage others to check the assumptions and calculations."
+ },
+ {
+  "id": "TED_2022_04_06:TED_005",
+  "answer": "Our Texas factory could produce more than 100 gigawatt-hours of batteries per year, and I hope it can reach that scale within a couple of years. When asked how much of the much larger global requirement we might produce, I want to be clear that I am offering a guess rather than a firm promise. My estimate is that Tesla might eventually account for around 10 percent."
+ },
+ {
+  "id": "TED_2022_04_06:TED_006",
+  "answer": "People should be optimistic that humanity can solve the sustainable-energy challenge if it continues to push hard. Abundant clean energy could make it practical to remove carbon dioxide from the atmosphere and oceans, because extracting carbon requires energy. It could also make desalination inexpensive and allow much greater fresh-water production. I add that reducing fossil-fuel combustion would improve air quality by cutting toxic gases and fine particles that are harmful to people's lungs."
+ },
+ {
+  "id": "TED_2022_04_06:TED_007",
+  "answer": "Self-driving development has involved repeated apparent breakthroughs that later turn out to be temporary plateaus. Progress rises quickly and then slows as engineers discover that the system has reached a local limit. I argue that genuinely reliable autonomous driving requires more than recognizing road markings: roads were designed for human vision and biological brains, so a computer system must develop sophisticated vision and real-world artificial intelligence to interpret complex situations."
+ },
+ {
+  "id": "TED_2022_04_06:TED_008",
+  "answer": "We have moved beyond treating each camera image separately. A single frame can be ambiguous, while a synchronized video segment from all eight cameras gives a more complete view of the scene and how it changes over time. We need consistent human labelling across all camera views and frames, and we have developed our own tools to support that work. Because manually labelling video is too slow at scale, the aim is to automate most labelling and let people correct mistakes, using those corrections to improve future automatic labelling."
+ },
+ {
+  "id": "TED_2022_04_06:TED_009",
+  "answer": "The system needs memory across both time and space, while keeping that memory within practical computer limits. For example, if a pedestrian walks behind a truck and becomes hidden, a human driver remembers where the pedestrian was and anticipates that they may emerge on the other side. A vehicle needs to reason about objects that are temporarily occluded rather than reacting only to what is visible in the current frame. The car was already driving me around Austin without intervention much of the time, though I acknowledge that the broader system still had limitations."
+ },
+ {
+  "id": "TED_2022_04_06:TED_010",
+  "answer": "Internal deadlines should be as ambitious as reasonably possible, because teams tend to use the time they are given, and work rarely finishes earlier than the schedule. I also argue that media coverage often highlights incorrect predictions while overlooking successful ones. Over a long career, mistakes accumulate and can create a misleading picture if considered without achievements. I accept that some predictions are early or late, but realizing a major technological advance can matter more than meeting the original predicted date."
+ },
+ {
+  "id": "TED_2022_04_06:TED_011",
+  "answer": "Solving autonomous driving requires real-world artificial intelligence. A self-driving car can be thought of as a robot on four wheels, and some of the intelligence developed for it could be generalized to a robot that walks on legs. I identify two major challenges for humanoid robots: enough intelligence to navigate the real world and carry out useful tasks without detailed instructions, and the ability to manufacture them at large scale. I believe we have relevant strengths in AI and manufacturing, while still needing specialized sensors and actuators."
+ }
+]

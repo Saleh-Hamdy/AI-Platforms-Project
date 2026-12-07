@@ -1,0 +1,250 @@
+[
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_001",
+    "question": "If you were 22 years old today, what major problems or technologies would you choose to work on?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_002",
+    "question": "What did you focus on when you were younger, and what helped you build companies that could have a major impact on the future?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_003",
+    "question": "Do you think people who want to make themselves useful to society should pursue PhD degrees?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_004",
+    "question": "How should someone determine which project or problem would allow them to be most useful?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_005",
+    "question": "How did you decide to start SpaceX despite the enormous risks and the possibility that the company would fail?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_006",
+    "question": "Does technology automatically improve over time, or does it require people to actively work on making it better?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_007",
+    "question": "How do you find the courage to pursue ambitious ideas when other people consider them unrealistic or crazy?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_008",
+    "question": "How do you deal with the possibility of failure when pursuing something extremely ambitious?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_009",
+    "question": "What do you think are the chances of establishing a human colony on Mars, and when could people realistically go there?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_010",
+    "question": "Would you personally travel on the first mission to Mars, and what difficulties would people face when communicating with Earth?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_011",
+    "question": "What would a positive future for artificial intelligence look like, and how could humanity achieve it?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_012",
+    "question": "How could humans overcome the limitations of biological intelligence and interact more effectively with artificial intelligence?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_013",
+    "question": "How do you think OpenAI is progressing as a newly established organization?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_014",
+    "question": "How do you divide your time between SpaceX, Tesla, and OpenAI, and what do you actually spend most of your working day doing?"
+  },
+  {
+    "id": "SAM_ALTMAN_HOW_TO_BUILD_FUTURE_2016:FUTURE_015",
+    "question": "What engineering challenges are you focusing on at SpaceX and Tesla, and why is improving the factory so important?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_001",
+    "question": "What would it take to build a future that people can genuinely feel excited about?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_002",
+    "question": "Is there a realistic way to avoid a climate catastrophe, and what would a sustainable-energy economy look like?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_003",
+    "question": "What is likely to limit the speed of the transition to sustainable energy?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_004",
+    "question": "How much battery capacity might the world need to become sustainable?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_005",
+    "question": "How much battery production could Tesla's Texas factory reach, and what portion of global battery needs might Tesla supply?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_006",
+    "question": "What benefits could a world powered by sustainable energy bring beyond cleaner electricity?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_007",
+    "question": "Why has predicting the arrival of fully self-driving cars been so difficult?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_008",
+    "question": "What gives you confidence in Tesla's current self-driving system and its ability to improve?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_009",
+    "question": "What does a self-driving car need to remember in order to anticipate hazards safely?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_010",
+    "question": "Do you deliberately set aggressive timelines, and how should people judge predictions that are delayed?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_011",
+    "question": "How did progress on self-driving lead you to believe Tesla could build a useful humanoid robot?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_012",
+    "question": "What could a humanoid robot do in a home, and what safety measures would be important?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_013",
+    "question": "Will people eventually have personal robots at home, and when might they become available?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_014",
+    "question": "How much might a humanoid robot cost?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_015",
+    "question": "Will robots take people's jobs, and what kind of economy could widespread robotics create?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_016",
+    "question": "What is the main danger you see from advanced AI, and how might Neuralink relate to it?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_017",
+    "question": "Why do humans need a higher-bandwidth connection with computers, and what is Neuralink intended to do?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_018",
+    "question": "What are Neuralink's first intended applications, and how soon could it become a high-bandwidth interface?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_019",
+    "question": "How could Neuralink help address the long-term risks of AI?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_020",
+    "question": "What makes Starship important for the future of space transportation?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_021",
+    "question": "How is Starship designed to carry people and cargo to Mars and support return journeys?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_022",
+    "question": "Could Starship serve destinations beyond Mars, and what did you expect for its first orbital launch attempt?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_023",
+    "question": "How many Starships and how many people might be needed to establish a self-sustaining city on Mars?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_024",
+    "question": "Whose city would a settlement on Mars be, and why does humanity need to become multiplanetary?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_025",
+    "question": "How should a future Martian settlement decide its laws and form of government?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_026",
+    "question": "What scientific opportunities could Starship's large payload capacity create?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_027",
+    "question": "What does SpaceX still need to prove before Starship can fulfil its wider ambitions?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_028",
+    "question": "How could Tesla, SpaceX, The Boring Company and Neuralink complement one another, and could Starship enable very fast travel on Earth?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_029",
+    "question": "Why not combine all your companies into one organization focused on building an exciting future?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_030",
+    "question": "How do you think about being one of the world's richest people, and does your wealth affect the way you work?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_031",
+    "question": "How do you think about philanthropy and criticism of billionaires?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_032",
+    "question": "Why do you believe population decline is a serious threat to civilization?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_033",
+    "question": "What motivates you to keep working, and what questions about life matter most to you?"
+  },
+  {
+    "id": "TED_2022_04_06:TED_034",
+    "question": "Are you optimistic about the future, and what would you tell young people who feel sad or pessimistic about it?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_001",
+    "question": "What will the world look like in ten years if artificial intelligence and advanced technology continue developing successfully?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_002",
+    "question": "When do you expect artificial intelligence to surpass the combined intelligence of all humans?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_003",
+    "question": "How will artificial intelligence and humanoid robots transform the economy and the production of goods and services?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_004",
+    "question": "Will money still have value or matter in a future dominated by artificial intelligence and robotics?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_005",
+    "question": "How can humanity ensure that superintelligent artificial intelligence remains beneficial to humans?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_006",
+    "question": "Will humans remain in control of artificial intelligence when AI becomes significantly more intelligent than people?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_007",
+    "question": "How dangerous could artificial intelligence and advanced robotics become, and what do you believe humanity should do about these risks?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_008",
+    "question": "How should artificial intelligence companies cooperate to improve AI safety and prevent dangerous technologies from being released?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_009",
+    "question": "Could China become the global leader in artificial intelligence, and what factors determine which country leads AI development?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_010",
+    "question": "What role should governments play in regulating artificial intelligence and preventing the release of dangerous AI models?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_011",
+    "question": "How will artificial intelligence and humanoid robots affect employment, and how quickly could AI replace human workers?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_012",
+    "question": "Will work eventually become optional when artificial intelligence and robots can perform almost every human job?"
+  },
+  {
+    "id": "ECONOMIST_2026_07_29:AI_013",
+    "question": "How could society support people who lose their jobs because of artificial intelligence and automation?"
+  }
+]

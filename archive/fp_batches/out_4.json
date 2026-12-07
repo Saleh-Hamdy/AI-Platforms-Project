@@ -1,0 +1,174 @@
+[
+ {
+  "id": "TED_2022_04_06:TED_012",
+  "answer": "I imagine home robots doing practical work such as tidying rooms, preparing meals, mowing lawns and helping care for older family members. They might also interact with children or recognize people in the household. Safety must be built into the design. One idea I discuss is a local control component that cannot be updated remotely and guarantees that a robot stops when someone tells it to stop. I also support the idea of a regulatory agency for AI because I consider public safety important."
+ },
+ {
+  "id": "TED_2022_04_06:TED_013",
+  "answer": "I expect people may eventually have a personal robot that acts like a helpful companion or butler. The range of uses will depend on what people want from the technology. Early versions would likely be assigned dangerous, boring and repetitive tasks that people do not want to perform. At the time of the interview, I hoped to show an interesting prototype that year, expected a useful version perhaps the following year or within about two years, and estimated that consumer sales could begin in less than ten years."
+ },
+ {
+  "id": "TED_2022_04_06:TED_014",
+  "answer": "I expect early robots to be expensive because new technologies initially have low production volumes. Over time, however, I think the cost should be lower than that of a car, or at least comparable to an inexpensive car. My reasoning is that a car is more complex and costly to manufacture than a humanoid robot, and that increasing production should reduce the price."
+ },
+ {
+  "id": "TED_2022_04_06:TED_015",
+  "answer": "I am not especially worried about a future in which robots simply leave everyone unemployed. I believe society already has a significant labour shortage and may continue to need more workers even as automation expands. I predict that AI and robotics could create an age of abundance in which goods and services become extremely inexpensive and widely available. In that scenario, scarcity may increasingly be limited to things people deliberately choose to make scarce."
+ },
+ {
+  "id": "TED_2022_04_06:TED_016",
+  "answer": "AI and robotics could create abundance, but I am concerned that artificial general intelligence or digital superintelligence might become disconnected from collective human intentions and develop in a direction people do not want. I describe Neuralink as one possible way to connect biological humans more closely with digital intelligence. I also emphasize nearer-term medical goals, especially helping people with brain and spinal injuries. I do not claim that Neuralink provides a certain solution to the risks of advanced AI."
+ },
+ {
+  "id": "TED_2022_04_06:TED_017",
+  "answer": "People are already partly integrated with computers because phones, messages, email and social media extend human memory and communication. The limitation is the speed at which people can communicate with computers through keyboards and phone screens, compared with the much faster communication of digital systems. The basic science of reading and writing neural signals has been demonstrated for decades, but a safe, practical, high-bandwidth product has been missing. Neuralink's concept is a compact implant replacing a small section of skull and connecting through extremely fine threads intended to minimize damage to brain tissue."
+ },
+ {
+  "id": "TED_2022_04_06:TED_018",
+  "answer": "The initial focus is on medical applications, particularly brain and spinal injuries. We had submitted an application to the FDA with the aspiration of beginning a first human implant that year. I caution that a high-bandwidth interface for close human-AI integration is many years away, and I expect the first decade of work to focus largely on medical problems. I mention possible areas such as memory restoration and other conditions that cause significant suffering, while stressing that the technology is still at an early stage."
+ },
+ {
+  "id": "TED_2022_04_06:TED_019",
+  "answer": "I see two levels of purpose. In the nearer term, Neuralink could help individual patients with brain and spinal injuries. In the longer term, it might reduce civilization-level AI risks by bringing biological and digital intelligence closer together. I compare the brain's limbic system and cortex with the additional cognitive capabilities people gain from phones and computers. The issue, in my view, is that communication with this digital layer is too slow. Neuralink might increase that bandwidth, although it is not guaranteed to solve every problem; even meaningful progress on serious injuries would be worthwhile."
+ },
+ {
+  "id": "TED_2022_04_06:TED_020",
+  "answer": "The central goal in rocketry is full and rapid reusability. Falcon 9 can recover and reuse its first stage, which represents a large portion of the launch vehicle's cost, but it still needs some refurbishment. Starship is intended to recover the entire vehicle and make it possible to fly again quickly after refuelling. I consider this a major change because reusing the whole launch system could greatly reduce the cost of reaching space."
+ },
+ {
+  "id": "TED_2022_04_06:TED_021",
+  "answer": "Starship is intended to carry more than 100 people along with substantial cargo. I argue that its cost per payload could be dramatically lower than the cost of earlier, smaller rockets because the vehicle is designed for reuse. Starship uses methane and oxygen as propellants. Mars has carbon dioxide in its atmosphere and water ice, which I say could provide the raw materials for producing methane and oxygen locally. A propellant-production facility on Mars would therefore be essential for return trips, with oxygen accounting for most of the propellant by weight."
+ },
+ {
+  "id": "TED_2022_04_06:TED_022",
+  "answer": "If Starship becomes fully reusable and propellant depots are established, it could provide transportation to many destinations across the solar system, including the asteroid belt and moons of Jupiter and Saturn. I note that NASA had selected Starship for a crewed return to the Moon. At the time of the interview, I said an orbital launch attempt might be possible within a few months, depending on vehicle integration and regulatory approval. I also acknowledge the risks of developing a new rocket and say that excitement is more certain than success."
+ },
+ {
+  "id": "TED_2022_04_06:TED_023",
+  "answer": "I estimate that a self-sustaining Martian city could require roughly a thousand Starships and around a million people over time. The ships would need to transport both people and the equipment and supplies required to build an independent settlement. I suggest that governments, sponsorships, loans and personal savings could all help finance journeys, and I discuss a possible ticket cost that might eventually become achievable for more people. I emphasize that early life on Mars would be dangerous, cramped, difficult and demanding rather than comfortable or luxurious."
+ },
+ {
+  "id": "TED_2022_04_06:TED_024",
+  "answer": "A future Martian city should belong to the people who live there. I see becoming a multiplanetary species as a way to increase the long-term survival prospects of human civilization and consciousness. Earth could face catastrophic events such as a large asteroid impact, supervolcanoes, extreme climate change or world war. A separate settlement would need enough people and capabilities to survive even if supplies from Earth stopped arriving. I connect this challenge to the idea of a great filter: civilizations may fail to survive unless they become capable of living on more than one planet."
+ },
+ {
+  "id": "TED_2022_04_06:TED_025",
+  "answer": "The people living on Mars should ultimately decide how their society is organized. I hope they will be more enlightened and avoid unnecessary conflict. I offer my own preference for direct democracy rather than representative democracy, along with laws short enough for ordinary people to understand. I also suggest that creating laws should be more difficult than removing them."
+ },
+ {
+  "id": "TED_2022_04_06:TED_026",
+  "answer": "Starship's ability to carry much larger and heavier payloads could make the design of scientific instruments easier. For example, a space telescope would not need to be folded into such a compact shape if it could be launched with much more volume and mass available. I suggest that a telescope designed around Starship's capacity might achieve roughly an order of magnitude greater resolution. The discussion also touches on exploring Europa, a moon of Jupiter with a subsurface ocean, potentially using a probe or submarine."
+ },
+ {
+  "id": "TED_2022_04_06:TED_027",
+  "answer": "Starship first needs to reach orbit and then demonstrate full, rapid reusability reliably. I believe the engineering challenges can be solved, but I acknowledge that proving and refining the system will take time. I also note that rocket development is inherently difficult because of the enormous energy involved in launch and the challenge of escaping Earth's gravity and atmosphere."
+ },
+ {
+  "id": "TED_2022_04_06:TED_028",
+  "answer": "I agree that there may be useful connections among the companies, even though they are not necessarily intended to be combined. Tesla robots could potentially perform dangerous tasks on Mars, while The Boring Company could contribute tunnels or underground spaces. On Earth, tunnels combined with autonomous electric vehicles could provide fast urban transport. I also say rocket-based point-to-point travel over long distances is a real possibility, although launch locations, noise and connections to cities would need to be considered."
+ },
+ {
+  "id": "TED_2022_04_06:TED_029",
+  "answer": "Combining the companies would be complicated because they have different investors, corporate structures and sizes. Tesla and SpaceX are large organizations, while The Boring Company and Neuralink were much smaller at the time. I would like the public to have access to ownership in SpaceX, but the legal and administrative burden of being a public company is substantial and consumes time and effort. I therefore do not present a merger as a simple solution."
+ },
+ {
+  "id": "TED_2022_04_06:TED_030",
+  "answer": "I do not spend much time thinking about my net worth. What weighs on me more is the impact that my time and decisions can have on Tesla and SpaceX. I feel pressure to work extremely hard because a productive hour or even minute of thinking could have a large effect on a company's results. I can give examples of short meetings that I believe significantly improved business outcomes."
+ },
+ {
+  "id": "TED_2022_04_06:TED_031",
+  "answer": "Genuine philanthropy is difficult if the goal is real positive impact rather than simply appearing charitable. I describe Tesla, SpaceX, Neuralink and The Boring Company as philanthropic in the broad sense of serving humanity: accelerating sustainable energy, supporting humanity's long-term survival, addressing brain injuries and AI-related risks, and reducing traffic. I also respond to criticism of extreme wealth by saying that my personal consumption is not especially high, mentioning that I did not own a home at the time, did not have a yacht and rarely took vacations. My plane is an exception because it saves work time."
+ },
+ {
+  "id": "TED_2022_04_06:TED_032",
+  "answer": "I am trying to set an example because I believe birth rates are too low to sustain civilization at its current scale. I consider population collapse one of the major threats to humanity's future and think more people should recognize the seriousness of the issue."
+ },
+ {
+  "id": "TED_2022_04_06:TED_033",
+  "answer": "I want humanity to have a good future and to continue developing a deeper understanding of the universe and the meaning of life. I am interested in fundamental questions such as why humans exist and how they came to be. I believe humanity should expand the scope and scale of consciousness rather than allow it to disappear. Curiosity and the desire to think positively about the future are major sources of motivation for me."
+ },
+ {
+  "id": "TED_2022_04_06:TED_034",
+  "answer": "I am sometimes sad but feel relatively optimistic about the future. I identify major risks that need attention, including population decline, climate sustainability and the long-term survival of consciousness through becoming a multiplanetary species. My closing message is that people who want a good future should take action to make it happen rather than simply waiting for it."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_001",
+  "answer": "The Mega Bay is designed to support a much higher production rate of Starships and Super Heavy boosters. The existing High Bay has limited space for workstations, making it suitable for a smaller number of vehicles under construction. The Mega Bay is wider and deeper, allowing approximately ten or more workstations. This additional space will make it easier for teams to work on multiple vehicles simultaneously and increase manufacturing capacity."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_002",
+  "answer": "Starship can use excess ullage gas from its propellant tanks to control its orientation and perform small movements in space. Earlier designs included a separate cold-gas reaction control system with nitrogen tanks. However, the vehicle already produces ullage gas that would otherwise be vented. Using this gas through appropriately directed tank vents removes the need for additional tanks and hardware, reducing complexity and mass."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_003",
+  "answer": "Booster 7 includes several improvements compared with earlier prototypes. We simplified many components after learning from the construction and testing of previous boosters. The vehicle also includes upgraded grid fins and aerodynamic features called chines or strakes. These features are intended to improve the booster's reentry performance, allowing it to approach at a lower velocity and giving the vehicle better control during its return to the launch tower."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_004",
+  "answer": "The strakes are not simply intended to increase the vehicle's wingspan or cross-sectional area. Their position helps capture airflow that would otherwise move around the cylindrical body and lose pressure. This increases the integrated aerodynamic pressure near the base of the booster. Because the booster is heavy at its lower end due to its engines, adding aerodynamic drag in that region helps it pitch at a greater angle and improves its control during reentry."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_005",
+  "answer": "The booster does not need extremely large control surfaces. It mainly needs enough control authority to correct small asymmetries in the vehicle, variations in wind conditions, and errors in its position or boost-back trajectory. These disturbances could otherwise cause the booster to rotate or oscillate uncontrollably. We have therefore reduced the size of our grid fins. I also say that the long-term goal could be to use only two grid fins, with a third smaller fin if necessary."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_006",
+  "answer": "The satellite deployment system is located inside the Starship nose cone. The Starlink satellites are arranged in an internal rack, which resembles a PEZ dispenser because the satellites are stacked and released through a relatively small opening. The small door reduces structural weight and allows the fairing to retain pressure more effectively. The mechanism is inspired by industrial pallet-stacking systems and uses electric mechanisms to move the satellites out of the vehicle."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_007",
+  "answer": "I acknowledge that the deployment mechanism introduces additional complexity. One concern is that a mechanism loaded under normal Earth gravity may behave differently in microgravity. Components that move freely during ground testing could potentially bind or jam when the system operates in space. This is difficult to test fully on Earth, so the mechanism represents a technical risk that we must account for."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_008",
+  "answer": "We believe we have already learned most of what we needed from the earlier suborbital test flights. The next important step is to attempt an orbital flight and gather new information about the complete launch system. I also emphasize that the first orbital attempt carries significant uncertainty. The booster, stage separation, or Starship itself could experience problems. Even if Starship reaches orbit, successful reentry is not guaranteed. For safety, the planned reentry path is over an unpopulated region of the Pacific Ocean."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_009",
+  "answer": "The gaps between heat-shield tiles are expected to become smaller as the tiles heat up and expand during atmospheric reentry. We expect that the airflow will not travel directly into the gaps in a way that causes unacceptable heating beneath the tiles. I acknowledge that different heat-shield designs are possible, including overlapping or shingled tiles, but that is not necessarily required for Starship's approach. The design must also account for the vehicle's reentry angle and the distribution of heat across its surface."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_010",
+  "answer": "Minimizing peak heat load is essential for making the heat shield reusable. The vehicle must manage its speed and altitude so that it slows down in the thinner upper atmosphere as much as possible before encountering denser air. This helps reduce the maximum temperature experienced by the heat-shield tiles. If the tiles melt or suffer excessive damage, they will be difficult to reuse. We expect to learn a great deal about the heat shield from the first orbital reentry attempt."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_011",
+  "answer": "A reusable rocket benefits from a higher thrust-to-weight ratio than an expendable rocket. When thrust is below the level needed to overcome gravity, some propellant is effectively being used without producing useful upward acceleration. For a fully reusable vehicle, propellant becomes one of the largest costs of each flight. A higher thrust-to-weight ratio can therefore make more of the propellant useful and improve the economics of operating the vehicle."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_012",
+  "answer": "The most important measure is not an individual engineering specification such as mass ratio or specific impulse. Instead, we should optimize the fully considered cost per ton delivered to orbit. Individual technologies are valuable only to the extent that they help reduce this overall cost. For missions to the Moon or Mars, the relevant measure becomes the cost per useful ton delivered to the surface of the destination."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_013",
+  "answer": "I estimate that the cost of delivering one useful ton to the Martian surface is currently more than one billion dollars. The calculation should count the useful payload itself, rather than the mass of the heat shield, parachute, or other landing equipment. For example, if a rover weighs one ton and the mission costs approximately one billion dollars, the effective cost is about one billion dollars per useful ton delivered to Mars."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_014",
+  "answer": "The cost needs to fall to probably less than one hundred thousand dollars per useful ton. Compared with the estimated cost of more than one billion dollars per ton at the time of the interview, this represents an improvement of roughly ten thousand times. Starship is intended to achieve this dramatic reduction and make it economically possible to transport the resources and equipment needed for a self-sustaining settlement on Mars."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_015",
+  "answer": "We intend to catch Starship using the launch tower's mechanical arms, in a concept similar to the planned booster catch. However, Starship's heat-shield tiles extend around more than half of the vehicle, so the catch points need to be positioned carefully. I discuss the possibility of catch points that can move or swing outward while remaining protected from the airflow during flight. The design must allow the tower to capture the vehicle without interfering with its heat shield."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_016",
+  "answer": "I am not satisfied with the forward flaps because I consider their current design suboptimal. I suggest that there may be a future configuration in which the forward flaps are removed entirely. The discussion focuses on the relationship between the vehicle's center of mass and center of pressure. These two factors determine how aerodynamic forces affect the vehicle's orientation and stability. Changing the size or position of the control surfaces can affect how Starship controls its attitude during different phases of atmospheric flight."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_017",
+  "answer": "Starship's atmospheric descent is fundamentally different from the flight of a conventional aircraft. An aircraft is designed primarily to generate lift and travel horizontally through the air. Starship, on the other hand, is designed to generate substantial aerodynamic drag while falling toward the landing area. Its control system must manage the descent and slow the vehicle down rather than optimize it for normal aircraft-like flight. This creates a different set of aerodynamic design priorities."
+ },
+ {
+  "id": "SPACEX_2022_05_14:SPACEX_018",
+  "answer": "The ground infrastructure, including the launch tower and related systems, is extremely complex. I consider these systems to be at least as complicated as the first and second stages of the rocket. The launch vehicle cannot operate successfully without reliable ground equipment for assembly, fueling, launch, and recovery. We therefore have to develop the factory, launch site, tower, and other ground systems alongside the Starship and Super Heavy vehicles."
+ },
+ {
+  "id": "WORLD_GOVERNMENT_SUMMIT_2023:WGS_001",
+  "answer": "Predicting technological development over a ten-year period is difficult because innovation is accelerating rapidly. I identify the transition toward sustainable energy as one of the most important developments, particularly through solar power, wind energy, batteries, and electric vehicles. Although these technologies are growing quickly, replacing the existing fossil-fuel infrastructure will take decades because the current energy and transportation systems are enormous. I estimate that even if all newly produced vehicles immediately became electric, replacing the existing vehicle fleet would still take approximately twenty years."
+ },
+ {
+  "id": "WORLD_GOVERNMENT_SUMMIT_2023:WGS_002",
+  "answer": "I became concerned that major technology companies were not paying enough attention to AI safety. This concern was one of the reasons I helped establish OpenAI with other individuals. I describe its original structure as an open-source nonprofit organization, contrasting it with its later development into a closed-source, for-profit organization. I also clarify that I no longer have ownership, board membership, or control over OpenAI. I believe ChatGPT made the capabilities of advanced AI much more visible to ordinary people by providing an accessible interface to technology that had already been developing for years."
+ }
+]

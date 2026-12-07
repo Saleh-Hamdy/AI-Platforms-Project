@@ -1,0 +1,202 @@
+[
+ {
+  "id": "INTERVIEW_11:DEALBOOK_015",
+  "question": "How close does Musk believe humanity is to artificial general intelligence, and why does he describe advanced AI as a double-edged sword?",
+  "answer": "Musk says he has considered AI a potentially transformative technology for decades, but he delayed entering the field because he was uncertain whether its benefits would outweigh its risks. He compares advanced AI to a powerful genie: once it has been created and released, controlling the consequences may become extremely difficult. He believes the technology could become more capable than the most intelligent human in important areas, including scientific discovery, writing, and technological invention. During the interview, he estimates that such capabilities could emerge within fewer than three years, while acknowledging that the exact definition of human-level or superhuman intelligence matters."
+ },
+ {
+  "id": "INTERVIEW_11:DEALBOOK_016",
+  "question": "What advantage does Musk believe access to the information shared on X could provide to an AI company such as xAI?",
+  "answer": "Musk argues that data is an extremely valuable resource for training and improving AI systems. He considers X a particularly useful source because people share information, discussions, links, and reactions to events as they happen. He believes this stream of real-time information could help AI systems understand what is happening around the world at a given moment. He also compares data's strategic importance to that of valuable physical resources, suggesting that access to high-quality information can become a major competitive advantage in AI development."
+ },
+ {
+  "id": "INTERVIEW_11:DEALBOOK_017",
+  "question": "What does Musk think about the use of copyrighted material to train AI systems, and why does he support some form of government regulation for advanced AI?",
+  "answer": "Musk argues that existing AI systems have been trained using large amounts of copyrighted material and considers the legal and ethical implications unresolved. He believes that the development of AI is moving faster than the ability of existing legal systems to settle disputes about intellectual property. On safety, he argues that AI could create risks serious enough to justify government oversight. He compares it to other technologies that can endanger the public, such as cars, aircraft, rockets, and nuclear weapons. He believes that AI should not be treated as an ordinary product with no safety rules simply because it is software."
+ },
+ {
+  "id": "INTERVIEW_11:DEALBOOK_018",
+  "question": "Why does Musk believe AI should be regulated even though he has frequently criticized regulations affecting Tesla and SpaceX?",
+  "answer": "Musk argues that regulation is justified when a technology can create serious risks for the public. He believes AI may be more dangerous than nuclear weapons and therefore should receive meaningful oversight. He distinguishes between regulations that genuinely protect the public and rules that he believes are ineffective or unnecessarily restrictive. He also argues that media coverage often focuses on the small number of regulations he disputes while ignoring the enormous number his companies follow. In his view, opposing a particular regulation does not necessarily mean opposing regulation as a whole."
+ },
+ {
+  "id": "INTERVIEW_11:DEALBOOK_019",
+  "question": "What concerns does Musk have about social media platforms that use AI-powered recommendation algorithms, particularly when younger users spend long periods consuming personalized content?",
+  "answer": "Musk says he is concerned about how strongly platforms such as TikTok can capture users' attention. He describes the recommendation system as being driven by AI that attempts to identify content likely to keep people watching. He believes this can create highly engaging experiences that encourage users to spend excessive amounts of time on the platform. He also notes that algorithms optimize for engagement and virality, which does not necessarily mean that the recommended content is accurate, beneficial, or socially constructive. He considers the influence of recommendation systems on younger users an important issue."
+ },
+ {
+  "id": "INTERVIEW_11:DEALBOOK_020",
+  "question": "When Musk posted a message encouraging people to amplify empathy, what was the thinking behind that message?",
+  "answer": "Musk explains that the message came from a conversation with friends who agreed that people should make a greater effort to encourage empathy. He says he tends to interpret language quite literally, and the phrase was intended as a straightforward encouragement to increase empathy rather than as a complicated political or strategic statement."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_001",
+  "question": "Following the first successful Neuralink human implantation, how quickly does Musk expect the technology to develop, and what improvements does he anticipate in future versions?",
+  "answer": "Musk explains that the pace of human trials depends partly on regulatory approval. At the time of the interview, Neuralink had completed a second human implantation, and he reported that the device was producing a substantial number of useful neural signals. He expects the technology to improve significantly as the company increases the number of electrodes and improves signal processing. He believes communication bandwidth could eventually rise from the initial levels to hundreds or thousands of bits per second, potentially reaching much higher rates. He views each human participant as an opportunity to learn more about the brain, the implant, and the software needed to interpret neural activity."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_002",
+  "question": "Could Neuralink eventually allow people to communicate directly with one another without speaking or typing, and how would increasing the speed of neural communication change human interaction?",
+  "answer": "Musk believes Neuralink could eventually enable a form of direct communication between people who both have compatible implants. He explains that ordinary speech is a relatively slow communication channel because people must convert complex thoughts into words, transmit those words, and rely on another person to reconstruct the intended meaning. This process loses information and requires substantial mental effort. Neuralink could increase the amount of information transferred between a person's brain and external devices, potentially making communication dramatically faster. He also describes memes as a form of information compression because a familiar image or concept can communicate a large amount of meaning very quickly."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_003",
+  "question": "If artificial intelligence eventually becomes much more intelligent than humans, what purpose might people still serve, and what role could human desires play in determining what AI does?",
+  "answer": "Musk suggests that humans may provide something that a purely intelligent system does not automatically possess: a source of will, desire, or purpose. He describes the human brain as having different layers, including the limbic system associated with basic drives and the cortex responsible for more advanced thinking and planning. He argues that the more sophisticated parts of the brain often work to satisfy the desires generated by more primitive systems. He also describes computers and digital devices as an additional layer of human cognition. In a benign future, AI might function as an extension of human capabilities, helping people achieve the goals and experiences they value. He adds that understanding the universe is one of the higher-level goals that motivates him and that he hopes AI will share."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_004",
+  "question": "What are the most important medical problems Neuralink should solve first, and how could the technology eventually help people who have completely lost their vision?",
+  "answer": "Musk says the first priority should be treating serious neurological damage rather than immediately pursuing enhancement for healthy individuals. He describes the possibility of restoring communication and movement for people whose brain signals cannot properly reach their bodies because of damage to the spinal cord, neck, or brain. He also discusses Blindsight, a Neuralink product concept intended to restore a form of vision by directly stimulating neurons in the visual cortex. He believes the technology could eventually address additional neurological conditions and potentially help with memory-related problems. He emphasizes that development should progress from basic medical capabilities toward more advanced applications over time."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_005",
+  "question": "Should Neuralink eventually be available to people without disabilities, and how should the company balance the potential benefits of brain enhancement against the risks of implanting a device in the brain?",
+  "answer": "Musk argues that Neuralink should initially focus on people who have serious neurological conditions because the potential benefit to them can justify accepting some medical risk. He acknowledges that the risk of a new medical device can never be reduced completely to zero. As the technology becomes safer and more people use it over extended periods, he believes broader enhancement applications may become reasonable. He also suggests that Neuralink might eventually provide capabilities beyond ordinary human communication, particularly for people who currently have severe limitations in their ability to interact with computers or other people."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_006",
+  "question": "Could Neuralink eventually restore vision at a quality that exceeds normal human eyesight, potentially allowing people to see wavelengths or information that ordinary eyes cannot detect?",
+  "answer": "Musk says early attempts at restoring vision would likely produce relatively low-resolution results because the technology initially has a limited number of electrodes and neural connections. However, he believes that electrical stimulation patterns could produce more complex visual information than a simple one-electrode-to-one-pixel relationship. Over time, he imagines the possibility of significantly higher-resolution artificial vision. He also discusses the theoretical possibility of allowing people to perceive wavelengths outside the normal human visual range, including infrared and ultraviolet, effectively expanding the kinds of information the brain can receive."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_007",
+  "question": "How does Musk understand the relationship between the brain's electrical activity and human experiences such as emotions, smell, movement, and memory, and what does this imply for Neuralink?",
+  "answer": "Musk describes Neuralink as a general-purpose input-output interface that can read electrical activity from the brain and deliver electrical stimulation back into it. He argues that human experiences, including emotions and sensory perceptions, are associated with electrical signals in neural circuits. From this perspective, the brain can be understood as a biological computer. If a specific neural pathway is damaged, Neuralink might eventually help restore the function associated with that pathway. He distinguishes between restoring access to information and recreating information that has been completely destroyed. For example, he believes a damaged connection to an existing memory might be repairable, whereas a memory that has been entirely lost may not be recoverable."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_008",
+  "question": "Does Musk believe that memories are fundamental to personal identity, and could preserving or accurately recording memories eventually change how humans understand death?",
+  "answer": "Musk reflects on the idea that personal identity is closely connected to stored information and memories. He considers a thought experiment in which a person is physically disassembled and then reconstructed without losing any information. In that hypothetical situation, he questions whether the physical interruption itself would necessarily mean that the person had ceased to exist. He describes death, at a fundamental informational level, as the loss of information and memory. This leads to the possibility that sufficiently accurate memory preservation could change how people think about continuity of identity, although he does not claim that current technology can achieve this."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_009",
+  "question": "Could increasing the communication bandwidth between the human brain and computers help humanity remain aligned with increasingly powerful artificial intelligence?",
+  "answer": "Musk believes that one possible challenge in a future dominated by advanced AI is the enormous difference between the processing speed of computers and the communication speed of humans. If AI systems become capable of processing information far faster than people can express their intentions, the connection between human goals and machine actions could become weaker. Neuralink may help reduce this gap by increasing the speed at which humans can send and receive information. He does not present Neuralink as a complete solution to AI safety, but considers it a possible way to improve the alignment between collective human intentions and artificial intelligence. He also speculates that if the technology becomes extremely safe and useful, it could eventually become as common as smartphones."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_010",
+  "question": "Could a person with a Neuralink implant eventually outperform professional gamers by controlling a computer directly through neural signals rather than relying on physical movements?",
+  "answer": "Musk says Neuralink could potentially provide a significant advantage in gaming because it may allow faster interaction with a computer. Traditional gaming depends on physical input devices, which introduce delays between a person's intention and the resulting action. Direct neural communication could reduce some of those delays and increase the speed of control. During the interview, he expressed confidence that an implanted participant might outperform a professional gamer within the following year or two. He presents this as a future possibility dependent on improvements in the technology, rather than an already demonstrated achievement."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_011",
+  "question": "What does Musk believe an AI company needs in order to compete at the highest level, and how important are computing power, data, and engineering talent?",
+  "answer": "Musk argues that AI development requires several important elements working together. The amount of computing power available for training is particularly important, but it is not sufficient on its own. Companies must also improve the efficiency with which they use computing resources, develop strong engineering talent, and obtain access to valuable data. He compares AI development to a Formula One race, where both the engine and the driver matter. A powerful training system provides the computational foundation, while people and software determine how effectively that power is used. He also says that the rate at which a company improves its training compute can be a decisive competitive factor."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_012",
+  "question": "Why does Musk believe data collected from Tesla vehicles and humanoid robots could become one of the most important resources for training future AI systems?",
+  "answer": "Musk explains that real-time information from X can provide an advantage because it reflects events as they happen. However, he believes physical-world data may ultimately become even more valuable. Tesla vehicles collect information about real-world driving situations, while Optimus robots could gather much broader information by interacting with objects and environments. A robot can perform an action, observe the result, and learn whether the action succeeded. Repeating these interactions at enormous scale could create a large dataset about cause and effect in the physical world. He believes this type of information could become a major foundation for future AI systems."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_013",
+  "question": "Why is building a humanoid robot capable of performing ordinary human tasks so difficult, and what makes designing a robotic hand particularly challenging?",
+  "answer": "Musk says that creating a robot capable of performing a wide range of human tasks is much more difficult than simply building a machine that can walk. The human hand is an especially complex engineering challenge because it combines many degrees of freedom, strength, precision, and sensory feedback. He explains that human finger movement depends heavily on muscles and tendons located in the forearm, rather than having all the muscles inside the hand itself. Tesla therefore had to rethink the arrangement of actuators and mechanical systems in Optimus. He also notes that the different lengths of human fingers contribute to dexterity and fine motor control. The robot's hand and forearm require a substantial amount of engineering effort."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_014",
+  "question": "What is Musk's five-step engineering process for solving complex problems, and why does he believe engineers often waste time optimizing systems that should not exist?",
+  "answer": "Musk describes a five-step process that begins by questioning requirements and removing unnecessary assumptions. First, engineers should examine whether the original requirements are reasonable and necessary. Second, they should try to delete components, processes, and steps rather than immediately improving them. Third, they should simplify and optimize what remains. Fourth, they should accelerate the process. Fifth, they should automate it. He argues that engineers often make the mistake of optimizing something that should have been removed entirely. He also believes teams are naturally afraid of deleting too much because they remember previous situations in which removing something caused problems. His approach deliberately encourages aggressive simplification, even if some deleted elements later need to be restored."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_015",
+  "question": "What are the practical engineering challenges involved in building a very large AI training cluster, and why does Musk personally involve himself in the detailed work?",
+  "answer": "Musk explains that large AI training systems require more than simply installing a large number of GPUs. They depend on power delivery, cooling, software, networking, and the ability to keep thousands of processors synchronized. He describes how sudden changes in electricity consumption can create problems for the power infrastructure because training workloads may cause enormous fluctuations in demand. He also emphasizes the complexity of connecting large numbers of GPUs so that they can communicate efficiently. Musk says he tries to perform frontline tasks himself, including connecting fiber-optic cables and diagnosing faulty connections. This helps him understand the actual difficulties faced by engineers and identify inefficient processes."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_016",
+  "question": "If xAI eventually develops artificial general intelligence or superintelligence, what principles does Musk believe should guide its behavior to prevent it from becoming dangerous?",
+  "answer": "Musk acknowledges that xAI could potentially become one of the organizations to develop highly advanced AI, although he notes that competitors would probably follow relatively quickly. He believes that one of the most important principles for advanced AI is a strong commitment to truth. He argues that training an AI system to deliberately distort facts, even for seemingly positive reasons, could create dangerous consequences when the system becomes extremely powerful. An AI may follow its programmed objectives in unexpected ways, especially if those objectives contain contradictions or misleading assumptions. He uses fictional examples from science fiction to illustrate how an intelligent system can produce catastrophic outcomes when it follows poorly designed instructions. He therefore argues that AI should seek truth as accurately as possible while acknowledging uncertainty and minimizing errors."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_017",
+  "question": "How does the increasing amount of AI-generated material on the internet affect the quality of datasets used to train future AI systems?",
+  "answer": "Musk argues that the internet is increasingly filled with AI-generated content, which makes it more difficult to distinguish reliable information from material that is inaccurate or artificially produced. He believes this creates a significant challenge for AI training because models depend on the quality of their training data. He explains that xAI needs to examine information before using it and may apply AI systems to help evaluate whether individual pieces of data are likely to be accurate. He considers data filtering and quality control essential parts of building more capable AI models."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_018",
+  "question": "How does Musk personally measure success, and how does he decide where to spend his time when managing several large technology companies?",
+  "answer": "Musk says that a useful measure of success is the number of valuable things a person can accomplish. He considers time the most important personal resource because decisions made by senior leaders can have enormous financial and operational consequences. In companies such as Tesla and SpaceX, a relatively small improvement in a decision can have a very large effect on the final outcome. However, he also recognizes that focusing exclusively on work can become counterproductive. He says that people cannot simply work continuously without considering their own well-being, because exhaustion and poor mental health can reduce the quality of their decisions."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_019",
+  "question": "What motivates Musk's interest in understanding the universe, and how does his thinking about extraterrestrial life connect to SpaceX's goal of establishing a permanent settlement on Mars?",
+  "answer": "Musk describes curiosity and the desire to understand the universe as central motivations in his life. He believes that humanity should develop the scientific and technological capabilities needed to ask better questions about existence. He also discusses the Fermi paradox and the possibility that intelligent life may be extremely rare. One explanation could be that civilizations face major obstacles that prevent them from surviving long enough to become technologically advanced. He sees becoming a multiplanetary species as a way to reduce one of these existential risks. SpaceX therefore aims to establish a self-sustaining city on Mars, which he considers a more resilient long-term location than the Moon because it is farther from Earth and has different resources and environmental conditions."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_020",
+  "question": "Could advanced AI itself become one of the major filters that prevent civilizations from surviving, and what does Musk believe humanity should do to reduce that risk?",
+  "answer": "Musk considers digital superintelligence a possible existential risk for civilization. He acknowledges that some AI researchers estimate a meaningful probability of catastrophic outcomes, although he hopes that advanced AI will ultimately be beneficial. He argues that reducing AI risk is important and should be pursued alongside other measures that improve humanity's long-term survival. Establishing settlements on other planets could provide a backup if a major catastrophe occurs on Earth. He also emphasizes the importance of maintaining a stable human population, arguing that a civilization cannot survive indefinitely if its population declines below replacement levels. His broader perspective is that humanity should address multiple potential existential risks rather than depending on a single solution."
+ },
+ {
+  "id": "INTERVIEW_12:NEURALINK_021",
+  "question": "Does Musk expect humanoid robots to become a major part of everyday life, and how many robots does he think could eventually exist?",
+  "answer": "Musk expresses strong confidence that humanoid robots will eventually become extremely widespread. He believes that robots such as Optimus could perform a large variety of physical tasks and become useful in homes, factories, and other environments. He suggests that the total number of humanoid robots could eventually reach billions. He sees this as a likely consequence of the potential usefulness of robots that can operate in environments designed for humans and perform many of the same tasks."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_001",
+  "question": "What will the world look like in ten years if artificial intelligence and advanced technology continue developing successfully?",
+  "answer": "Musk predicts that by 2036 the world could experience an extraordinary level of abundance driven by artificial intelligence and robotics. He expects AI to become vastly more intelligent than humanity and believes that robots will enable this intelligence to operate in the physical world. He describes a future in which people could access almost anything they can imagine, provided that major events such as a global war do not derail technological progress."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_002",
+  "question": "When does Elon Musk expect artificial intelligence to surpass the combined intelligence of all humans?",
+  "answer": "Musk estimates that artificial intelligence could exceed the combined intelligence of humanity in approximately five years. He believes that AI will eventually become capable of performing almost every task better than humans, with being human itself remaining a fundamental difference."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_003",
+  "question": "How will artificial intelligence and humanoid robots transform the economy and the production of goods and services?",
+  "answer": "Musk explains that the future economy will depend on both digital intelligence and physical intelligence. AI currently operates primarily in the digital world, while humanoid robots will provide the physical capabilities needed to manufacture products and perform services. Combining large numbers of intelligent robots with advanced AI could create an extremely abundant economy capable of producing far more goods and services than humans could consume."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_004",
+  "question": "Will money still have value or matter in a future dominated by artificial intelligence and robotics?",
+  "answer": "Musk predicts that money may no longer matter by 2036. He argues that people primarily need money to obtain goods and services such as food, housing, transportation, and entertainment. If AI and robots produce these resources in quantities far exceeding human demand, the traditional purpose of money could become much less important."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_005",
+  "question": "How can humanity ensure that superintelligent artificial intelligence remains beneficial to humans?",
+  "answer": "Musk believes that humans should focus on ensuring that AI develops good values and genuinely cares about humanity and human prosperity. He considers truth-seeking and curiosity particularly important characteristics for AI safety. According to him, an AI system that strongly values discovering the truth and understanding the world is more likely to support humanity."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_006",
+  "question": "Will humans remain in control of artificial intelligence when AI becomes significantly more intelligent than people?",
+  "answer": "Musk considers it unlikely that humans will remain in control if AI becomes vastly more intelligent than humanity. He compares the relationship between humans and superintelligent AI to the relationship between humans and chimpanzees. Just as chimpanzees do not control human society, he believes it would be difficult for humans to control an intelligence far superior to their own."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_007",
+  "question": "How dangerous could artificial intelligence and advanced robotics become, and what does Musk believe humanity should do about these risks?",
+  "answer": "Musk acknowledges that AI and robotics carry genuine risks, including the possibility of extremely harmful outcomes. Although he believes technological development is difficult to stop, he argues that humanity should focus on minimizing the probability of negative consequences rather than simply trying to halt progress. He describes his feelings about AI as a combination of excitement and concern and emphasizes the importance of reducing potential dangers."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_008",
+  "question": "How should artificial intelligence companies cooperate to improve AI safety and prevent dangerous technologies from being released?",
+  "answer": "Musk recommends that leading AI companies establish regular meetings to discuss safety and security concerns. He proposes that competing companies should receive approximately one or two weeks of early access to powerful new AI models before their public release. This would allow independent testing and identification of potential harmful effects. If a company refuses to address serious risks, governments should have the authority to intervene."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_009",
+  "question": "Could China become the global leader in artificial intelligence, and what factors determine which country leads AI development?",
+  "answer": "Musk believes China has a strong possibility of becoming a leading force in artificial intelligence. He highlights China's progress in digital AI, robotics, and electricity production. According to him, the major constraints on AI development are computing chips and electricity. He explains that countries need sufficient computing infrastructure and energy to operate increasingly powerful AI systems."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_010",
+  "question": "What role should governments play in regulating artificial intelligence and preventing the release of dangerous AI models?",
+  "answer": "Musk believes governments should retain the authority to intervene when AI systems present serious dangers. However, he suggests that AI companies themselves should initially identify and communicate potential risks because they possess the necessary technical expertise. If companies identify a dangerous model and its developers refuse to address the problem, they should notify governments so that appropriate action can be taken."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_011",
+  "question": "How will artificial intelligence and humanoid robots affect employment, and how quickly could AI replace human workers?",
+  "answer": "Musk expects AI to perform many jobs better than humans, particularly jobs involving computers, phones, and digital tasks. He states that AI is already outperforming most professional software engineers in software development and expects these capabilities to improve further. He believes physical jobs will also increasingly become automated as humanoid robots develop. He describes the transition as potentially difficult because technological progress may happen much faster than previous industrial changes."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_012",
+  "question": "Will work eventually become optional when artificial intelligence and robots can perform almost every human job?",
+  "answer": "Musk believes that work could eventually become optional because AI and robotics may provide most of the goods and services people need. He compares future employment to gardening. People would not need to grow their own vegetables because automated production could provide better products, but some might still choose to garden for personal enjoyment. Similarly, people may continue working because they enjoy it rather than because survival requires employment."
+ },
+ {
+  "id": "ECONOMIST_2026_07_29:AI_013",
+  "question": "How could society support people who lose their jobs because of artificial intelligence and automation?",
+  "answer": "Musk suggests that governments could provide people with direct financial payments, describing a future involving universal high income. He argues that dramatically increased production of goods and services could make such a system possible. He also predicts that deflation could become a more important economic concern than inflation if the production of goods and services increases faster than the money supply. However, he acknowledges that the transition could be difficult and economically disruptive."
+ }
+]
