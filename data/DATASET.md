@@ -12,16 +12,16 @@ Six batches of 43/43/43/43/43/40 answers rewritten by Claude subagents under fix
 source answer, no new facts/numbers/names, drop the third-person frame, fix verb agreement, length within ±25 %.
 Questions are unchanged.
 
-## Validation (`_work/scripts/validate_dataset.py`, run against the original source)
+## Validation (`archive/scripts/validate_dataset.py`, run against the original source)
 - Negative control: the original third-person data gives 764 FAIL; the rewritten data gives **0 FAIL**.
 - Checks: required fields, duplicate id, exact and near-duplicate (≥0.90), speaker name absent, no third-person opening,
   numbers ⊆ source, length ratio 0.70–1.30 (FAIL) / 0.75–1.25 (WARN), new capitalized terms (WARN).
 - 16 WARN (6.3 %) are impersonal declaratives with no "I/we" (e.g. technical explanations); kept as direct speech.
-- Manual review (Claude, not a human grader): 28 pairs (2 per interview, 11 %; ids in `_work/review_sample_ids.json`)
+- Manual review (Claude, not a human grader): 28 pairs (2 per interview, 11 %; ids in `archive/_work/review_sample_ids.json`)
   read in full against the source. **0 content errors** (no added facts, numbers or stance changes; hedges kept).
   Minor: WGS_004 adds a rhetorical "Look at the history of…". A human teammate should still sign off on a second sample.
 - Style finding (1) **FIXED**: 56/255 questions named "Musk/Elon/he" in third person; rewritten to second person
-  ("Do you believe…") by `_work/scripts/fix_questions.py` (same ids, answers and split; 54 train, 2 eval; pre-fix backup in
+  ("Do you believe…") by `archive/scripts/fix_questions.py` (same ids, answers and split; 54 train, 2 eval; pre-fix backup in
   `_work/backup_before_q_fix/`). Remaining third-person questions: 0.
 - Style finding (2) **open**: 124/255 answers (49 %) keep reporting verbs ("I argue/emphasize/point to…"), and 52 answers
   have ≥3 sentences starting with "I", which reads less like speech and may teach stilted openers.

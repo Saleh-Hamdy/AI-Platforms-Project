@@ -30,4 +30,4 @@ transcript text is **not** in the repository, so wording cannot be re-checked ag
 
 ## Handoff to Student 2
 Use `data/raw/elon musk interviews.zip` as the only input. Rebuild the inventory with:
-`python -I _work/scripts/build_inventory.py` (exit 0 = 14 rows, counts match, no orphans).
+`python -I archive/scripts/build_inventory.py` (exit 0 = 14 rows, counts match, no orphans).

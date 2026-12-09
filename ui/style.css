@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 0; }
+main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1rem; }
+label { display: block; font-weight: 600; margin-top: 1rem; }
+textarea, input, button { font: inherit; box-sizing: border-box; }
+textarea { width: 100%; padding: 0.5rem; }
+.settings { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.settings input { display: block; }
+button { margin-top: 1rem; padding: 0.5rem 1.5rem; cursor: pointer; }
+button:disabled { cursor: wait; }
+.note { border-left: 4px solid #d97706; padding-left: 0.75rem; }
+.muted { opacity: 0.75; }
+.error { border: 1px solid #dc2626; border-radius: 4px; padding: 0.75rem; }
+#answer { white-space: pre-wrap; }
