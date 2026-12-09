@@ -1,7 +1,9 @@
 """Offline HTTP contract tests; no model download or real inference."""
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 from fastapi.testclient import TestClient
+from jinja2.sandbox import ImmutableSandboxedEnvironment
 from app import main, config
 
 
@@ -61,6 +63,42 @@ class APITests(unittest.TestCase):
                 cors = client.options("/chat", headers={"Origin": "https://example.com", "Access-Control-Request-Method": "POST"})
                 self.assertEqual(cors.headers["access-control-allow-origin"], "*")
             self.assertTrue(model.closed)
+
+
+class SeedTests(unittest.TestCase):
+    def test_seed_is_optional(self):
+        model = FakeModel()
+        with patch.object(main, "load_model", return_value=model):
+            with TestClient(main.app) as client:
+                for body in [{"question": "x"}, {"question": "x", "seed": None},
+                             {"question": "x", "seed": -1}]:
+                    with self.subTest(body=body):
+                        self.assertEqual(client.post("/chat", json=body).status_code, 200)
+        for call in model.calls:
+            self.assertTrue(0 <= call["seed"] < 2**32 - 1)
+
+
+class PromptTemplateTests(unittest.TestCase):
+    """The served prompt must match the one used in training (notebook.ipynb)."""
+
+    def render(self, template):
+        env = ImmutableSandboxedEnvironment(trim_blocks=True, lstrip_blocks=True)
+        return env.from_string(template).render(
+            messages=[{"role": "system", "content": "SYS"},
+                      {"role": "user", "content": "Q?"}],
+            bos_token="<|begin_of_text|>", add_generation_prompt=True,
+            strftime_now=lambda _: "01 Jan 2099")
+
+    def test_date_pinned_and_one_bos(self):
+        original = (Path(__file__).parents[1] / "elon_lora_adapter" /
+                    "chat_template.jinja").read_text(encoding="utf-8")
+        # The exported GGUF may carry the template with or without its BOS line.
+        for template in [original, original.replace("{{- bos_token }}", "")]:
+            text = self.render(main.training_template(template))
+            self.assertTrue(text.startswith("<|begin_of_text|><|start_header_id|>system"))
+            self.assertEqual(text.count("<|begin_of_text|>"), 1)
+            self.assertIn("Today Date: 26 Jul 2024", text)
+            self.assertNotIn("2099", text)
 
 
 if __name__ == "__main__":
