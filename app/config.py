@@ -11,6 +11,8 @@ SYSTEM_PROMPT = (
     "Stay on the question, explain your reasoning from first principles, and keep answers to a short paragraph. "
     "You are not Elon Musk: do not invent specific facts, numbers, quotes or events."
 )
+# The "Today Date" line used in training (notebook.ipynb, CONFIG["date_string"]).
+PROMPT_DATE = "26 Jul 2024"
 # Allow room for long Unicode questions and up to 512 generated tokens.
 N_CTX = 10240
 N_THREADS = min(os.cpu_count() or 2, 4)

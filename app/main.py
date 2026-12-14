@@ -14,9 +14,22 @@ from app import config
 logger = logging.getLogger(__name__)
 
 
+def training_template(template: str) -> str:
+    """Make the GGUF chat template render prompts the way training did.
+
+    llama-cpp-python would otherwise fill in today's date, and the Unsloth
+    export may drop the BOS line that the training prompts started with.
+    """
+    prefix = '{%- set date_string = "' + config.PROMPT_DATE + '" -%}\n'
+    if "bos_token" not in template:
+        prefix += "{{- bos_token }}\n"
+    return prefix + template
+
+
 def load_model():
     from huggingface_hub import hf_hub_download
     from llama_cpp import Llama
+    from llama_cpp.llama_chat_format import Jinja2ChatFormatter
 
     path = hf_hub_download(repo_id=config.HF_REPO_ID,
                            filename=config.GGUF_FILENAME, token=False)
@@ -29,6 +42,13 @@ def load_model():
     if not model.metadata.get("tokenizer.chat_template"):
         model.close()
         raise RuntimeError("The GGUF is missing its chat template.")
+    eos, bos = model.token_eos(), model.token_bos()
+    model.chat_handler = Jinja2ChatFormatter(
+        template=training_template(model.metadata["tokenizer.chat_template"]),
+        eos_token=model.detokenize([eos], special=True).decode("utf-8"),
+        bos_token=model.detokenize([bos], special=True).decode("utf-8"),
+        stop_token_ids=[eos],
+    ).to_chat_handler()
     return model
 
 
@@ -53,8 +73,7 @@ class ChatRequest(BaseModel):
     question: str = Field(min_length=1, max_length=2000, strict=True)
     max_new_tokens: int = Field(default=256, ge=1, le=512, strict=True)
     temperature: float = Field(default=0.7, ge=0.0, le=1.5, strict=True)
-    seed: int = Field(default_factory=lambda: secrets.randbelow(2**32 - 1),
-                      strict=True)
+    seed: int | None = Field(default=None, strict=True)
 
     @field_validator("question")
     @classmethod
@@ -79,6 +98,7 @@ def health():
 def chat(request: ChatRequest):
     messages = [{"role": "system", "content": config.SYSTEM_PROMPT},
                 {"role": "user", "content": request.question}]
+    seed = request.seed if request.seed is not None else secrets.randbits(32)
     # llama.cpp has mutable inference state; serialize concurrent requests.
     start = perf_counter()
     try:
@@ -88,7 +108,7 @@ def chat(request: ChatRequest):
             result = model.create_chat_completion(
                 messages=messages, max_tokens=request.max_new_tokens,
                 temperature=request.temperature, top_p=0.9,
-                seed=request.seed % (2**32 - 1), stream=False,
+                seed=seed % (2**32 - 1), stream=False,
             )
             answer = (result["choices"][0]["message"]["content"] or "").strip()
             if not answer:

@@ -1,6 +1,6 @@
 # Fine-tuning configuration & methodology (Student 4) — report section "Fine-tuning"
 
-Status: **planned configuration, reviewed offline. Not yet run on a GPU.**
+Status: **planned configuration, since run unchanged on a Tesla T4** (see `docs/talk_like_elon_artifacts/run_metadata.json`).
 Student 5 confirms the values actually used (see `DEVIATIONS` in the notebook and `run_metadata.json`).
 Nothing in this file is a measured training result.
 
